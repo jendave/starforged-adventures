@@ -6,7 +6,7 @@
  * they contain, so these effects have to be re-applied after import — see sequencer-effects.js.
  *
  * Keys are document UUIDs with "." replaced by "-", matching Sequencer's own encoding. Each value is
- * an array of [effectId, effectData] pairs, copied verbatim from the authoring world so that
+ * an array of [effectId, effectData] pairs, copied from the authoring world (bar the user id) so that
  * Sequencer's flag migrations apply as they normally would.
  *
  * To regenerate after re-authoring the passages in Foundry:
@@ -14,6 +14,8 @@
  *        --in <foundry-data>/worlds/<world>/data --out /tmp/journal -c --json
  *   2. Copy flags.sequencer.effects from /tmp/journal/sequencerDatabase_*.json, keeping only the
  *      entries whose UUIDs point at scenes belonging to this adventure.
+ *   3. Set every creatorUserId to null; the GM who restores the effects is credited instead. `npm run validate`
+ *      fails on a user id here, and on a key that does not name a token in the adventure's scenes.
  */
 
 export const WIND_CITY_EFFECTS = {
@@ -26,7 +28,7 @@ export const WIND_CITY_EFFECTS = {
 				"sequenceId": "tAHLbQPa4yE8pigK",
 				"creationTimestamp": 1786425669542,
 				"sceneId": "Icoz9Zv4bBAJogNt",
-				"creatorUserId": "OX4yvkc0FcRTWOpP",
+				"creatorUserId": null,
 				"moduleName": "Sequencer",
 				"users": false,
 				"name": null,
@@ -147,7 +149,7 @@ export const WIND_CITY_EFFECTS = {
 				"sequenceId": "qGQ8Hl42AYUWU4sk",
 				"creationTimestamp": 1786425681576,
 				"sceneId": "Icoz9Zv4bBAJogNt",
-				"creatorUserId": "OX4yvkc0FcRTWOpP",
+				"creatorUserId": null,
 				"moduleName": "Sequencer",
 				"users": false,
 				"name": null,
@@ -268,7 +270,7 @@ export const WIND_CITY_EFFECTS = {
 				"sequenceId": "vTB7VlSm5st34a5F",
 				"creationTimestamp": 1786425692609,
 				"sceneId": "Icoz9Zv4bBAJogNt",
-				"creatorUserId": "OX4yvkc0FcRTWOpP",
+				"creatorUserId": null,
 				"moduleName": "Sequencer",
 				"users": false,
 				"name": null,
@@ -389,7 +391,7 @@ export const WIND_CITY_EFFECTS = {
 				"sequenceId": "se6FYiTFYRsz8FJU",
 				"creationTimestamp": 1786435987961,
 				"sceneId": "Icoz9Zv4bBAJogNt",
-				"creatorUserId": "OX4yvkc0FcRTWOpP",
+				"creatorUserId": null,
 				"moduleName": "Sequencer",
 				"users": false,
 				"name": null,
@@ -512,7 +514,7 @@ export const WIND_CITY_EFFECTS = {
 				"sequenceId": "z393hMgot1RCOmUd",
 				"creationTimestamp": 1786435843510,
 				"sceneId": "Icoz9Zv4bBAJogNt",
-				"creatorUserId": "OX4yvkc0FcRTWOpP",
+				"creatorUserId": null,
 				"moduleName": "Sequencer",
 				"users": false,
 				"name": null,
@@ -658,7 +660,7 @@ export const WIND_CITY_EFFECTS = {
 				"sequenceId": "qzPnSlXAaK497uKj",
 				"creationTimestamp": 1786435853987,
 				"sceneId": "Icoz9Zv4bBAJogNt",
-				"creatorUserId": "OX4yvkc0FcRTWOpP",
+				"creatorUserId": null,
 				"moduleName": "Sequencer",
 				"users": false,
 				"name": null,

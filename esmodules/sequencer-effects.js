@@ -12,17 +12,13 @@
  * ready hook, which fires after the database exists and once per canvas load.
  */
 
-import { WIND_CITY_EFFECTS } from "./wind-city-effects.js";
+import { ADVENTURE_EFFECTS, countEffects, prepareEffects } from "./effect-data.js";
 
 const MODULE_ID = "rise-and-shining-star";
 const SEQUENCER_ID = "sequencer";
 const SEQUENCER_DATABASE_NAME = "sequencerDatabase";
 const EFFECTS_FLAG = `flags.${SEQUENCER_ID}.effects`;
 const RESTORED_SETTING = "restoredEffects";
-
-const ADVENTURE_EFFECTS = {
-	eEQyRYPlSFCBgbqj: WIND_CITY_EFFECTS
-};
 
 let reloading = false;
 
@@ -37,7 +33,8 @@ Hooks.once("init", () => {
 
 Hooks.on("preImportAdventure", (adventure, options) => {
 	const effects = ADVENTURE_EFFECTS[adventure.id];
-	if (!effects) return;
+	// The legacy importer passes its form data here instead of import options; the ready hook below covers it.
+	if (!effects || !Array.isArray(options?.postImport)) return;
 	options.postImport.push(() => restoreEffects(adventure.id, effects));
 });
 
@@ -68,7 +65,7 @@ async function restoreEffects(adventureId, effects) {
 	const database = game.journal.getName(SEQUENCER_DATABASE_NAME);
 	if (!database) return;
 
-	const applicable = filterResolvable(effects);
+	const applicable = prepareEffects(effects, game.user.id, (uuid) => Boolean(fromUuidSync(uuid)));
 	if (foundry.utils.isEmpty(applicable)) return;
 
 	await database.update({ [EFFECTS_FLAG]: applicable });
@@ -77,25 +74,9 @@ async function restoreEffects(adventureId, effects) {
 	restored[adventureId] = true;
 	await game.settings.set(MODULE_ID, RESTORED_SETTING, restored);
 
-	const count = Object.values(applicable).reduce((total, entries) => total + entries.length, 0);
-	console.log(`${MODULE_ID} | Restored ${count} persistent Sequencer effect(s)`);
+	console.log(`${MODULE_ID} | Restored ${countEffects(applicable)} persistent Sequencer effect(s)`);
 
 	await reloadPersistentEffects();
-}
-
-/**
- * Keep only the entries whose owning document is present in this world. Sequencer discards effects
- * whose UUID does not resolve, so writing entries for documents the GM chose not to import would
- * just be garbage collected.
- * @param {Record<string, Array>} effects   Effect data keyed by dash-encoded document UUID.
- * @returns {Record<string, Array>}
- */
-function filterResolvable(effects) {
-	const resolvable = {};
-	for (const [key, entries] of Object.entries(effects)) {
-		if (fromUuidSync(key.replaceAll("-", "."))) resolvable[key] = entries;
-	}
-	return resolvable;
 }
 
 /**

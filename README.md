@@ -10,7 +10,7 @@ Adventures for [Ironsworn: Starforged](https://tomkinpress.com/) to launch your 
 
 ## Adventures
 
-### [Rise & Shiningstar - An Adventure for Ironsworn: Starforged](https://github.com/jendave/starforged-adventures/blob/main/docs/rise-and-shiningstar.md)
+### [Rise & Shiningstar - An Adventure for Ironsworn: Starforged](https://www.gatling.xyz/rise-and-shiningstar/)
 
 > You have been called to a settlement known as Shiningstar, whether to answer a distress call, find a missing person, or strange visions beckon you. Whatever the case, upon your arrival, you discover that Shiningstar—the settlement that focused on healing and life—has taken a turn for the worse.
 >
@@ -34,7 +34,7 @@ An [Ironsworn:Starforged](https://tomkinpress.com/) Adventure Module by [Tavon G
 * [Download PDF version](https://ko-fi.com/s/4917995151)
 * [Buy the author a coffee](https://ko-fi.com/gatlingxyz)
 
-### [Wind City: Starforged Sector Starter](https://github.com/jendave/starforged-adventures/blob/main/docs/wind-city.md)
+### [Wind City: Starforged Sector Starter](https://rewritable.itch.io/wind-city)
 
 *A floating city, a shipping nexus, a storm below.*
 
@@ -48,7 +48,7 @@ Though written for Starforged, the sector starter is easily portable to most sci
 
 *Touchstones: The Outer Worlds' Murder on Eridanos, with notes of Freelancer and Mass Effect.*
 
-![Screenshot](https://github.com/jendave/starforged-adventures/blob/main/docs/wall-city-sector.jpg?raw=true)
+![Screenshot](https://github.com/jendave/starforged-adventures/blob/main/docs/wind-city-sector.jpg?raw=true)
 
 ---
 
@@ -73,9 +73,9 @@ https://github.com/jendave/starforged-adventures/releases/latest/download/module
 * In the Admin screen, on the `Game World` tab, click on `Create World`.
 * Choose `Starforged Adventures` from the left column of Adventures.
 * Choose `Ironsworn & Starforged` from the list of systems on the right.
-* Give you world a name in the `World Title` field.
+* Give your world a name in the `World Title` field.
 * Click `Continue`.
-* The world will start with the all `Starforged Adventures` adventures installed.
+* The world will start with all of the `Starforged Adventures` adventures installed.
 
 ## Manual Installation
 
@@ -98,20 +98,31 @@ https://github.com/jendave/starforged-adventures/releases/latest/download/module
 ## Troubleshooting and Tips
 
 * If a scene has a broken thumbnail, right-click on the menu item and select `Generate Thumbnail Image`.
+* The beams and walls of fire on Wind City's *Watson's Anchorage* scene are [Sequencer](https://foundryvtt.com/packages/sequencer) effects. The module adds them when the adventure is imported, or the first time a GM loads a scene afterwards. If you delete them, they stay deleted.
+* The Wind City tokens attached to the *Transfer Station* move with it through [Token Attacher](https://foundryvtt.com/packages/token-attacher). The module turns off token auto-rotation for those tokens so they move together instead of swinging around the station.
+* Rise & Shiningstar's *Settlement Progress Array* table rolls on the system's Derelict Settlement table (1 - 3) or the Infested theme's features (4 - 6).
+
+## Development
+
+* `npm test` runs the unit tests (Vitest).
+* `npm run validate` checks the manifest and its scripts, and each adventure: its tables, links, folders, tokens, images and Sequencer effects, and that no exported user id is left in it. Links and images in foundry-ironsworn, Starforged Custom Compendiums, Starsmith and core Foundry are checked when those projects are checked out alongside this one.
+* `npm run build` validates, then assembles the module under `dist/` and compiles `json-packs/` into `dist/packs/`. Close Foundry first if it has the packs open.
+* `npm run check` runs the tests and the build, as CI does.
+* `npm run unpack` extracts the packs from `dist/packs/` back into `json-packs/` after editing an adventure in Foundry. It brings back the user ids, so clear `ownership` and `_stats.lastModifiedBy` before committing (`npm run validate` lists them).
 
 ## Contact
 
 * [Ironsworn/Starforged Discord Server - FoundryVTT Channel](https://discord.com/channels/437120373436186625/867434336201605160) (jendave)
 * [FoundryVTT Discord Server - Module Discussion Channel](https://discord.com/channels/170995199584108546/513918036919713802) (jendave)
 * [VOID Affiliate Network Discord Server - Game Hacks Channel](https://discord.com/channels/1222986351272787990/1222986351792619687) (jendave)
-* [GitHub Repository](https://github.com/jendave/rise-and-shiningstar)
+* [GitHub Repository](https://github.com/jendave/starforged-adventures)
 * [Itch.io](https://jendave.itch.io/)
 
 ## Credits
 
 * [Rise & Shiningstar](https://www.gatling.xyz/rise-and-shiningstar/) by [Tavon Gatling](https://www.gatling.xyz/author/tavon/) used with permission from the author.
 * [Wind City: Starforged Sector Starter](https://rewritable.itch.io/wind-city) by [Rewritable](https://rewritable.itch.io) is licensed under the CC BY 4.0.
-* Module code by David Hudson and licensed for use under the use under the [MIT license](https://opensource.org/license/mit/).
+* Module code by David Hudson and licensed for use under the [MIT license](https://opensource.org/license/mit/).
 
 ## Acknowledgements
 

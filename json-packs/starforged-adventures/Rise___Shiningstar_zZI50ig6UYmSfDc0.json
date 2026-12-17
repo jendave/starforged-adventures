@@ -162,7 +162,7 @@
         "systemVersion": "1.28.0",
         "createdTime": 1786606524249,
         "modifiedTime": 1786606524249,
-        "lastModifiedBy": "2oblTQ0qCOjBq0f7"
+        "lastModifiedBy": null
       },
       "sort": 100000,
       "_id": "rZVks9wfQxoLeOZL",
@@ -328,7 +328,7 @@
         "systemVersion": "1.28.0",
         "createdTime": 1786606524249,
         "modifiedTime": 1786606524249,
-        "lastModifiedBy": "2oblTQ0qCOjBq0f7"
+        "lastModifiedBy": null
       },
       "_id": "3CTesFOOf4uuK7LT",
       "ownership": {
@@ -453,7 +453,7 @@
         "systemVersion": "1.28.0",
         "createdTime": 1786606524249,
         "modifiedTime": 1786606524249,
-        "lastModifiedBy": "2oblTQ0qCOjBq0f7"
+        "lastModifiedBy": null
       },
       "ownership": {
         "default": 0
@@ -617,7 +617,7 @@
         "systemVersion": "1.28.0",
         "createdTime": 1786606524249,
         "modifiedTime": 1786606524249,
-        "lastModifiedBy": "2oblTQ0qCOjBq0f7"
+        "lastModifiedBy": null
       },
       "_id": "L1VPOFFdBb19mJi3",
       "ownership": {
@@ -637,7 +637,7 @@
         "rank": 2,
         "current": 0,
         "completed": false,
-        "subtype": "bond",
+        "subtype": "progress",
         "starred": false,
         "hasTrack": false,
         "hasClock": true,
@@ -657,7 +657,7 @@
         "systemVersion": "1.28.0",
         "createdTime": 1786606524266,
         "modifiedTime": 1786606524266,
-        "lastModifiedBy": "2oblTQ0qCOjBq0f7"
+        "lastModifiedBy": null
       },
       "ownership": {
         "default": 0
@@ -672,7 +672,7 @@
         "rank": 2,
         "current": 0,
         "completed": false,
-        "subtype": "bond",
+        "subtype": "progress",
         "starred": false,
         "hasTrack": false,
         "hasClock": true,
@@ -692,7 +692,7 @@
         "systemVersion": "1.28.0",
         "createdTime": 1786606524266,
         "modifiedTime": 1786606524266,
-        "lastModifiedBy": "2oblTQ0qCOjBq0f7"
+        "lastModifiedBy": null
       },
       "_id": "X3U7axL7F3ZSf6Or",
       "ownership": {
@@ -708,7 +708,7 @@
         "rank": 2,
         "current": 0,
         "completed": false,
-        "subtype": "bond",
+        "subtype": "progress",
         "starred": false,
         "hasTrack": false,
         "hasClock": true,
@@ -728,7 +728,7 @@
         "systemVersion": "1.28.0",
         "createdTime": 1786606524266,
         "modifiedTime": 1786606524266,
-        "lastModifiedBy": "2oblTQ0qCOjBq0f7"
+        "lastModifiedBy": null
       },
       "_id": "kxtrnSZzjJBlo4D9",
       "ownership": {
@@ -859,7 +859,7 @@
           "image": {},
           "text": {
             "format": 1,
-            "content": "<blockquote><p>You know you need to head to Shiningstar, but the place – while familiar in name – is a mystery to you. You have no idea what this settlement is, or how to get there.</p><p>Good thing you're resourceful.</p></blockquote><h2>Locate Resources</h2><ul><li><p>Can you find someone with more knowledge about this? (@UUID[Compendium.foundry-ironsworn.starforgedmoves.Item.05909d6310d209a6]{Make a Connection})</p></li><li><p>Do you already know someone who has more knowledge about this? (@UUID[Compendium.foundry-ironsworn.starforgedmoves.Item.9f538fabf8998c5b]{Compel}/@UUID[Compendium.foundry-ironsworn.starforgedmoves.Item.13b2d777c6fb719d]{Gather Information} + @UUID[Compendium.foundry-ironsworn.starforgedmoves.Item.141aec8b92efd14b]{Develop Your Relationship})</p></li><li><p>Do you sneak into a secure government site to figure out what they know about Shiningstar? Do you steal a pamphlet from a passing salesperson? (@UUID[Compendium.foundry-ironsworn.starforgedmoves.Item.e6ed148eff82c171]{Face Dange}, or a Scene Challenge)</p></li><li><p>What public information is available? (@UUID[Compendium.foundry-ironsworn.starforgedmoves.Item.13b2d777c6fb719d]{Gather Information})</p></li><li><p>Do you threaten someone to tell you everything they know? You could also, I dunno, ask them nicely? Or just lie. Whatever floats your boat. (@UUID[Compendium.foundry-ironsworn.starforgedmoves.Item.9f538fabf8998c5b]{Compel})</p></li></ul><h2>Your Initial Investigation</h2><p>Roll 2–3 times on the following table to learn what you discover while getting prepared. Or perhaps you can take a number of clues based on the action die value of your previous moves. Or know them all. It's up to you!</p><p>@UUID[RollTable.UlnojI4egS7wHPc7]{Things You Uncover During Your Initial Investigation}</p><p>If you score a match (strong hit or a miss) while you prepare, you also learn this bit of information.</p><h2>REMEMBER: Fail forward</h2><p><a href=\"https://tomkinpress.com/pages/ironsworn-starforged\">Ironsworn: Starforged</a> is a game that encourages failing forward. This means that even when you Miss, you can still progress towards your goal. It'll just... suck a bit.</p><p>Here are some examples:</p><ul><li><p>You are trying to break into a government facility (@UUID[Compendium.foundry-ironsworn.starforgedmoves.Item.e6ed148eff82c171]{Face Danger} +shadow), but score a Miss. You could say you don't enter the building at all, but that's no fun. You can interpret this Miss as you do enter the building... and are very quickly met with resistance from the guards. Uh oh.</p></li><li><p>You try to ask around town and decipher the whereabouts of a murder suspect (@UUID[Compendium.foundry-ironsworn.starforgedmoves.Item.13b2d777c6fb719d]{Gather Information} +wits), but score a Miss. Just as the move entails, you still find something out... it's just worse than what you thought. That murderer? Actually, it's a serial killer. Or there's more than one!</p></li><li><p>You attempt to shoot down parts of the landscape to block the path behind you (@UUID[Compendium.foundry-ironsworn.starforgedmoves.Item.a2d7793b23c17489]{Secure an Advantage} +edge), but score a Miss. You could say your shots do nothing and the enemy advances. Or, you do actually shoot down the landscape... and now you are trapped with the ones you were trying to evade.</p></li></ul><p>However you go about this adventure – or any other – remember that a Miss doesn't always mean failure.</p><blockquote><p>Interesting. You feel better informed, even if you don't have much to go on. Regardless, it's time to make your preparations and head out. Something tells you to be quick. You can feel that time is running out...</p><p>No idea why.</p></blockquote>"
+            "content": "<blockquote><p>You know you need to head to Shiningstar, but the place – while familiar in name – is a mystery to you. You have no idea what this settlement is, or how to get there.</p><p>Good thing you're resourceful.</p></blockquote><h2>Locate Resources</h2><ul><li><p>Can you find someone with more knowledge about this? (@UUID[Compendium.foundry-ironsworn.starforgedmoves.Item.05909d6310d209a6]{Make a Connection})</p></li><li><p>Do you already know someone who has more knowledge about this? (@UUID[Compendium.foundry-ironsworn.starforgedmoves.Item.9f538fabf8998c5b]{Compel}/@UUID[Compendium.foundry-ironsworn.starforgedmoves.Item.13b2d777c6fb719d]{Gather Information} + @UUID[Compendium.foundry-ironsworn.starforgedmoves.Item.141aec8b92efd14b]{Develop Your Relationship})</p></li><li><p>Do you sneak into a secure government site to figure out what they know about Shiningstar? Do you steal a pamphlet from a passing salesperson? (@UUID[Compendium.foundry-ironsworn.starforgedmoves.Item.e6ed148eff82c171]{Face Danger}, or a Scene Challenge)</p></li><li><p>What public information is available? (@UUID[Compendium.foundry-ironsworn.starforgedmoves.Item.13b2d777c6fb719d]{Gather Information})</p></li><li><p>Do you threaten someone to tell you everything they know? You could also, I dunno, ask them nicely? Or just lie. Whatever floats your boat. (@UUID[Compendium.foundry-ironsworn.starforgedmoves.Item.9f538fabf8998c5b]{Compel})</p></li></ul><h2>Your Initial Investigation</h2><p>Roll 2–3 times on the following table to learn what you discover while getting prepared. Or perhaps you can take a number of clues based on the action die value of your previous moves. Or know them all. It's up to you!</p><p>@UUID[RollTable.UlnojI4egS7wHPc7]{Things You Uncover During Your Initial Investigation}</p><p>If you score a match (strong hit or a miss) while you prepare, you also learn this bit of information.</p><h2>REMEMBER: Fail forward</h2><p><a href=\"https://tomkinpress.com/pages/ironsworn-starforged\">Ironsworn: Starforged</a> is a game that encourages failing forward. This means that even when you Miss, you can still progress towards your goal. It'll just... suck a bit.</p><p>Here are some examples:</p><ul><li><p>You are trying to break into a government facility (@UUID[Compendium.foundry-ironsworn.starforgedmoves.Item.e6ed148eff82c171]{Face Danger} +shadow), but score a Miss. You could say you don't enter the building at all, but that's no fun. You can interpret this Miss as you do enter the building... and are very quickly met with resistance from the guards. Uh oh.</p></li><li><p>You try to ask around town and decipher the whereabouts of a murder suspect (@UUID[Compendium.foundry-ironsworn.starforgedmoves.Item.13b2d777c6fb719d]{Gather Information} +wits), but score a Miss. Just as the move entails, you still find something out... it's just worse than what you thought. That murderer? Actually, it's a serial killer. Or there's more than one!</p></li><li><p>You attempt to shoot down parts of the landscape to block the path behind you (@UUID[Compendium.foundry-ironsworn.starforgedmoves.Item.a2d7793b23c17489]{Secure an Advantage} +edge), but score a Miss. You could say your shots do nothing and the enemy advances. Or, you do actually shoot down the landscape... and now you are trapped with the ones you were trying to evade.</p></li></ul><p>However you go about this adventure – or any other – remember that a Miss doesn't always mean failure.</p><blockquote><p>Interesting. You feel better informed, even if you don't have much to go on. Regardless, it's time to make your preparations and head out. Something tells you to be quick. You can feel that time is running out...</p><p>No idea why.</p></blockquote>"
           },
           "video": {
             "controls": true,
@@ -1140,7 +1140,7 @@
         "systemVersion": "1.28.0",
         "createdTime": 1786606524273,
         "modifiedTime": 1786606524273,
-        "lastModifiedBy": "2oblTQ0qCOjBq0f7"
+        "lastModifiedBy": null
       },
       "ownership": {
         "default": 0
@@ -1372,7 +1372,7 @@
         "systemVersion": "1.28.0",
         "createdTime": 1786606524294,
         "modifiedTime": 1786606533374,
-        "lastModifiedBy": "2oblTQ0qCOjBq0f7"
+        "lastModifiedBy": null
       },
       "navName": "",
       "foreground": null,
@@ -1545,7 +1545,7 @@
         "systemVersion": "1.28.0",
         "createdTime": 1786606524305,
         "modifiedTime": 1786606524305,
-        "lastModifiedBy": "2oblTQ0qCOjBq0f7"
+        "lastModifiedBy": null
       },
       "ownership": {
         "default": 0
@@ -1554,7 +1554,7 @@
     {
       "name": "Arrival Mishap",
       "formula": "1d100",
-      "description": "<p>Roll 2-3 times on the following table to learn what you discover while getting prepared. Or perhaps you can take a number of clues based on the action die value of your previous moves. Or know them all. It's up to you!</p>",
+      "description": "<p>Use this table when you @UUID[Compendium.foundry-ironsworn.starforgedmoves.Item.ed490d43a2533506]{Set a Course} or @UUID[Compendium.foundry-ironsworn.starforgedmoves.Item.edac426b7c23f060]{Finish an Expedition} and encounter a mishap upon your arrival to Shiningstar. If you roll a miss and a match, roll multiple times and make it suck!</p>",
       "results": [
         {
           "range": [
@@ -1716,7 +1716,7 @@
         "systemVersion": "1.28.0",
         "createdTime": 1786606524305,
         "modifiedTime": 1786606524305,
-        "lastModifiedBy": "2oblTQ0qCOjBq0f7"
+        "lastModifiedBy": null
       },
       "_id": "8xvovtgLNmoFwZlm",
       "ownership": {
@@ -1883,7 +1883,7 @@
         "systemVersion": "1.28.0",
         "createdTime": 1786606524305,
         "modifiedTime": 1786606524305,
-        "lastModifiedBy": "2oblTQ0qCOjBq0f7"
+        "lastModifiedBy": null
       },
       "ownership": {
         "default": 0
@@ -2144,7 +2144,7 @@
         "systemVersion": "1.28.0",
         "createdTime": 1786606524305,
         "modifiedTime": 1786606524305,
-        "lastModifiedBy": "2oblTQ0qCOjBq0f7"
+        "lastModifiedBy": null
       },
       "ownership": {
         "default": 0
@@ -2448,7 +2448,7 @@
         "systemVersion": "1.28.0",
         "createdTime": 1786606524305,
         "modifiedTime": 1786606524305,
-        "lastModifiedBy": "2oblTQ0qCOjBq0f7"
+        "lastModifiedBy": null
       },
       "ownership": {
         "default": 0
@@ -2708,7 +2708,7 @@
         "systemVersion": "1.28.0",
         "createdTime": 1786606524305,
         "modifiedTime": 1786606524305,
-        "lastModifiedBy": "2oblTQ0qCOjBq0f7"
+        "lastModifiedBy": null
       },
       "ownership": {
         "default": 0
@@ -2874,7 +2874,7 @@
         "systemVersion": "1.28.0",
         "createdTime": 1786606524305,
         "modifiedTime": 1786606524305,
-        "lastModifiedBy": "2oblTQ0qCOjBq0f7"
+        "lastModifiedBy": null
       },
       "ownership": {
         "default": 0
@@ -3132,7 +3132,7 @@
         "systemVersion": "1.28.0",
         "createdTime": 1786606524305,
         "modifiedTime": 1786606524305,
-        "lastModifiedBy": "2oblTQ0qCOjBq0f7"
+        "lastModifiedBy": null
       },
       "ownership": {
         "default": 0
@@ -3390,8 +3390,84 @@
         "systemVersion": "1.28.0",
         "createdTime": 1786606524305,
         "modifiedTime": 1786606524305,
-        "lastModifiedBy": "2oblTQ0qCOjBq0f7"
+        "lastModifiedBy": null
       },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Settlement Progress Array",
+      "formula": "1d6",
+      "description": "<p>As you make progress through Shiningstar, roll on this array: 1 - 3 rolls the Derelict Settlement zone table, 4 - 6 the Infested location theme features. Change the split to make Shiningstar more or less infested.</p>",
+      "results": [
+        {
+          "range": [
+            1,
+            3
+          ],
+          "description": "",
+          "_id": "ojTvVa6bQ1nYs3Lk",
+          "type": "document",
+          "name": "Derelict Settlement",
+          "img": "icons/dice/d10black.svg",
+          "weight": 3,
+          "drawn": false,
+          "flags": {},
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.351",
+            "systemId": "foundry-ironsworn",
+            "systemVersion": "1.28.0",
+            "lastModifiedBy": null
+          },
+          "documentUuid": "Compendium.foundry-ironsworn.starforgedoracles.RollTable.38e9b606df06c3fd"
+        },
+        {
+          "range": [
+            4,
+            6
+          ],
+          "description": "",
+          "_id": "Hq2pR8xKfW4mZc7D",
+          "type": "document",
+          "name": "Infested Feature",
+          "img": "icons/dice/d10black.svg",
+          "weight": 3,
+          "drawn": false,
+          "flags": {},
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "13.351",
+            "systemId": "foundry-ironsworn",
+            "systemVersion": "1.28.0",
+            "lastModifiedBy": null
+          },
+          "documentUuid": "Compendium.foundry-ironsworn.starforgedoracles.RollTable.5d673d674c3d1395"
+        }
+      ],
+      "img": "icons/dice/d10black.svg",
+      "replacement": true,
+      "displayRoll": true,
+      "folder": "01nJBpoGJmzas428",
+      "sort": 140000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "foundry-ironsworn",
+        "systemVersion": "1.28.0",
+        "createdTime": 1797497006822,
+        "modifiedTime": 1797497006822,
+        "lastModifiedBy": null
+      },
+      "_id": "CvW4XQnQesG7b5g5",
       "ownership": {
         "default": 0
       }
@@ -3420,7 +3496,7 @@
         "systemVersion": "1.28.0",
         "createdTime": 1786606524333,
         "modifiedTime": 1786606524333,
-        "lastModifiedBy": "2oblTQ0qCOjBq0f7"
+        "lastModifiedBy": null
       }
     },
     {
@@ -3442,7 +3518,7 @@
         "systemVersion": "1.28.0",
         "createdTime": 1786606524333,
         "modifiedTime": 1786606524333,
-        "lastModifiedBy": "2oblTQ0qCOjBq0f7"
+        "lastModifiedBy": null
       }
     },
     {
@@ -3464,7 +3540,7 @@
         "systemVersion": "1.28.0",
         "createdTime": 1786606524333,
         "modifiedTime": 1786606524333,
-        "lastModifiedBy": "2oblTQ0qCOjBq0f7"
+        "lastModifiedBy": null
       }
     },
     {
@@ -3486,7 +3562,7 @@
         "systemVersion": "1.28.0",
         "createdTime": 1786606524333,
         "modifiedTime": 1786606524333,
-        "lastModifiedBy": "2oblTQ0qCOjBq0f7"
+        "lastModifiedBy": null
       }
     },
     {
@@ -3508,7 +3584,7 @@
         "systemVersion": "1.28.0",
         "createdTime": 1786606524333,
         "modifiedTime": 1786606524333,
-        "lastModifiedBy": "2oblTQ0qCOjBq0f7"
+        "lastModifiedBy": null
       }
     }
   ],
@@ -3524,7 +3600,7 @@
     "systemVersion": "1.25.3",
     "createdTime": 1755722997284,
     "modifiedTime": 1786606603361,
-    "lastModifiedBy": "2oblTQ0qCOjBq0f7"
+    "lastModifiedBy": null
   },
   "_key": "!adventures!zZI50ig6UYmSfDc0"
 }
